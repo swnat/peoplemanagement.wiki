@@ -162,7 +162,7 @@ For the DOM it is recommended to follow the format indicated below:
    <app-data-table [rowItems]="rowItems" [rowSettings]="rowSettings" [showFilter]="true" [showPagination]="true" [filteringFields]='filteringFields' (getAllData)="getAllData($event)"></app-data-table>
 </div>
 ```
-The generic table component is located at: /lib/data-table
+The generic table component is located at: /shared/data-table
 
 
 

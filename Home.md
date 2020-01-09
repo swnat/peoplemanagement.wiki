@@ -50,6 +50,67 @@ export class DataTableComponent {
 })
 export class CandidateService {}
 ```
+## CSS class and components
+**Typography:** Montserrat, Sans-serif.
+
+**Icon** we use “font-awesome” library
+
+**CSS for buttons** .btn .btn-pm
+![](https://github.com/swnat/peoplemanagement/blob/assets/button.png)
+![](https://github.com/swnat/peoplemanagement/blob/assets/Button_hover.png)
+
+**CSS for buttons cancel** .btn-cancel
+![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel.png)
+![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel_hover.png)
+
+**CSS buttons ADD participants** .btn-add-part
+![](https://github.com/swnat/peoplemanagement/blob/assets/button_add.png)
+![](https://github.com/swnat/peoplemanagement/blob/assets/button_add_hover.png)
+
+**Title** .form-title \
+![](https://github.com/swnat/peoplemanagement/blob/assets/title.png)
+
+**Pagination:** ngb-pagination component \
+https://ng-bootstrap.github.io/#/components/pagination/overview \
+![](https://github.com/swnat/peoplemanagement/blob/assets/pagination.png)
+
+**DatePicker:** ejs-datepicker component \
+![](https://github.com/swnat/peoplemanagement/blob/assets/calendar.png)
+
+**Popups:** ej2-angular-popups \
+https://www.npmjs.com/package/@syncfusion/ej2-angular-popups \
+![](https://github.com/swnat/peoplemanagement/blob/assets/popup.png)
+
+**Notification:** ngx-toastr \
+https://www.npmjs.com/package/ngx-toastr \
+File: notification.service.ts \
+![](https://github.com/swnat/peoplemanagement/blob/assets/notification.png)
+
+**NavBar** /shared/layout/header \
+![](https://github.com/swnat/peoplemanagement/blob/assets/navbar.png)
+
+**For create a new view**
+```Bash
+<div class="container">
+ <app-header></app-header>
+ <div class="card card-signin">
+   <div class="col-12 title form-title">
+     <div class="row col-12 position">
+       <div class="col-md-6">
+         <label class="text-title">Your Title</label>
+       </div>
+     </div>
+   </div>
+ </div>
+```
+## List Guideline
+The generic table component is located at: /lib/data-table
+
+## Form Guideline
+
+
+
+
 
 
 

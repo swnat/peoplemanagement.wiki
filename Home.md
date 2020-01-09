@@ -63,7 +63,7 @@ export class CandidateService {}
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel_hover.png)
 
-**CSS buttons ADD participants** .btn-add-part
+**CSS buttons ADD participants** .btn-add-part \
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_add.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_add_hover.png)
 
@@ -112,8 +112,35 @@ The generic table component is located at: /lib/data-table
 The **shared** directory contains components that are used throughout the application. For example, navbar, footers, etc.
 The **services** folder will have the logic to make the API calls.
 The two * **.module.ts** files will contain angular component configuration. The **app** folder contains the code of our application. We also look at the **assets** folder, which contains static files, **environments**, contains environment variables, and many other files that are part of our application. The **models** folder contains the models used across the application.
+## Form Guideline
+In the case of creating and editing forms, it would be advisable to use only one component for both cases. The routes for the forms will be defined as follows:
+```Bash
+<name> / add: For aggregation operations.
+<name> / edit /: id: For editing operations.
+```
+In the case of DOM the following structure will be followed:
+```Bash
+<div class="container">
+ <div class="col-12 title form-title-pm">
+   Your Title
+ </div>
+ <div class="form-pm">
+   <form [formGroup]="dataForm" id="dataForm" (ngSubmit)="onSubmit()">
 
-
+     <div class=" form-group">
+       <label for="inputAttribute">Attribute:</label>
+       <input type="text" formControlName="attribute" class="form-control"                                                              id="inputAttribute" placeholder="attribute">
+     </div>
+     ...
+     <div class="form-group">
+       <button type="submit" class="btn btn-pm">Save</button>
+     </div>
+   </form>
+ </div>
+</div>
+```
+For a new field a new line will be added with the same format for the input “attribute” indicated in the code. It is recommended to use the same classes to follow the same line already defined.
+In the definition of the component, the FormControl class must be used for binding with the DOM form and to define the patterns for entering the attributes.
 
 
 

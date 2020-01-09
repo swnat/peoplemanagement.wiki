@@ -1,4 +1,4 @@
-# Guide Style People Management
+# Style Guide People Management
 This document presents the syntax, conventions, and structure of the components. The purpose is to maintain a convention line to maintain the same line of code writing. \
 We follow the angular style guides: https://angular.io/guide/styleguide
 ## General Naming Guidelines
@@ -106,7 +106,12 @@ File: notification.service.ts \
 ## List Guideline
 The generic table component is located at: /lib/data-table
 
-## Form Guideline
+## Structure of People Management Front end project  
+![](https://github.com/swnat/peoplemanagement/blob/assets/frontend_structure.png)
+
+The **shared** directory contains components that are used throughout the application. For example, navbar, footers, etc.
+The **services** folder will have the logic to make the API calls.
+The two * **.module.ts** files will contain angular component configuration. The **app** folder contains the code of our application. We also look at the **assets** folder, which contains static files, **environments**, contains environment variables, and many other files that are part of our application. The **models** folder contains the models used across the application.
 
 
 

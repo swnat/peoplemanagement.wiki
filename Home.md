@@ -103,8 +103,6 @@ File: notification.service.ts \
    </div>
  </div>
 ```
-## List Guideline
-The generic table component is located at: /lib/data-table
 
 ## Structure of People Management Front end project  
 ![](https://github.com/swnat/peoplemanagement/blob/assets/frontend_structure.png)
@@ -141,6 +139,7 @@ In the case of DOM the following structure will be followed:
 ```
 For a new field a new line will be added with the same format for the input “attribute” indicated in the code. It is recommended to use the same classes to follow the same line already defined.
 In the definition of the component, the FormControl class must be used for binding with the DOM form and to define the patterns for entering the attributes.
+
 ## List Guideline
 For the creation of tables simply use the generic data table component. The tag to use it is the following <app-data-table> </app-data-table>.
 The variables that are used are listed in the following table: 
@@ -163,8 +162,7 @@ For the DOM it is recommended to follow the format indicated below:
    <app-data-table [rowItems]="rowItems" [rowSettings]="rowSettings" [showFilter]="true" [showPagination]="true" [filteringFields]='filteringFields' (getAllData)="getAllData($event)"></app-data-table>
 </div>
 ```
-
-
+The generic table component is located at: /lib/data-table
 
 
 

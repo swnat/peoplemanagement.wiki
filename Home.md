@@ -7,7 +7,7 @@ We follow the angular style guides: https://angular.io/guide/styleguide
 add-challenge.component.ts 
 add-challenge.component.spect.ts
 add-challenge.component.html
-add-challenge.component.
+add-challenge.component.css
 ```
 2. Use consistent names for all symbols. Names of folders and files should clearly convey their intent. For example, app/candidate/candidates-list.component.ts may contain a component that manages a list of heroes.
 3. Use dashes to separate words in the descriptive name. For example, add-challenge.component.ts

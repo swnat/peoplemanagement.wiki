@@ -55,11 +55,11 @@ export class CandidateService {}
 
 **Icon** we use “font-awesome” library
 
-**CSS for buttons** .btn .btn-pm
-![](https://github.com/swnat/peoplemanagement/blob/assets/button.png)
-![](https://github.com/swnat/peoplemanagement/blob/assets/Button_hover.png)
+**CSS for buttons save** .ok-btn
+![](https://github.com/swnat/peoplemanagement/blob/assets/button_save.png)
+![](https://github.com/swnat/peoplemanagement/blob/assets/button_save_hover.png)
 
-**CSS for buttons cancel** .btn-cancel
+**CSS for buttons cancel** .not-ok-btn
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel_hover.png)
 

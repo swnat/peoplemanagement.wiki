@@ -115,6 +115,9 @@ export class CandidateService {}
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_add.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_add_hover.png)
 
+**Breadcrumbs:** breadcrumbs component /shared/breadcrumbs/breadcrumbs \
+![](https://github.com/swnat/peoplemanagement/blob/assets/breadcrumbs.png)
+
 **Title** .form-title \
 ![](https://github.com/swnat/peoplemanagement/blob/assets/title.png)
 

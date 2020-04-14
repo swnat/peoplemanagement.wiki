@@ -59,9 +59,57 @@ export class CandidateService {}
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_save.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_save_hover.png)
 
-**CSS for buttons cancel** .not-ok-btn
+**CSS code for buttons** .ok-btn
+```Bash
+  .ok-btn {
+    float: right;
+    height: 2.5rem;
+    border: 0px;
+    color: #FFF;
+    border-radius: 0.3rem;
+    background-color: #73BB83;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 4px rgba(2, 0, 40, 0.25);
+  }
+
+  .ok-btn:hover, .ok-btn:focus{
+    border: 2px solid #73BB83;
+    background: #FFF;
+    color: #73BB83;
+    outline: none;
+  }
+```
+
+**CSS for button cancel** .not-ok-btn
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel_hover.png)
+
+**CSS code for button save** .not-ok-btn
+```Bash
+  .not-ok-btn {
+    float: right;
+    height: 2.5rem;
+    border: 0px;
+    font-size: 15px;
+    border-radius: 0.3rem;
+    background-color: #B46060;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #FFF;
+    text-align: center;
+    box-shadow: 0px 4px 4px rgba(2, 0, 40, 0.25);
+  }
+
+  .not-ok-btn:hover, .not-ok-btn:focus{
+    border: 2px solid #B46060;
+    background: #FFF;
+    color: #B46060;
+    outline: none;
+  }
+```
 
 **CSS buttons ADD participants** .btn-add-part \
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_add.png)

@@ -89,10 +89,12 @@ File: notification.service.ts \
 **NavBar** /shared/layout/header \
 ![](https://github.com/swnat/peoplemanagement/blob/assets/navbar.png)
 
+**SideBar** /shared/layout/header \
+![](https://github.com/swnat/peoplemanagement/blob/assets/sidebar.png)
+
 **For create a new view**
 ```Bash
 <div class="container">
- <app-header></app-header>
  <div class="card card-signin">
    <div class="col-12 title form-title">
      <div class="row col-12 position">
@@ -131,7 +133,7 @@ In the case of DOM the following structure will be followed:
      </div>
      ...
      <div class="form-group">
-       <button type="submit" class="btn btn-pm">Save</button>
+       <button type="submit" class="ok-btn">Save</button>
      </div>
    </form>
  </div>

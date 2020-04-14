@@ -180,7 +180,8 @@ In the case of DOM the following structure will be followed:
 
      <div class=" form-group">
        <label for="inputAttribute">Attribute:</label>
-       <input type="text" formControlName="attribute" class="form-control"                                                              id="inputAttribute" placeholder="attribute">
+       <input type="text" formControlName="attribute" class="form-control" 
+         id="inputAttribute" placeholder="attribute">
      </div>
      ...
      <div class="form-group">

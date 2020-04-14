@@ -59,7 +59,7 @@ export class CandidateService {}
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_save.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_save_hover.png)
 
-**CSS code for buttons** .ok-btn
+**CSS code for buttons save** .ok-btn
 ```Bash
   .ok-btn {
     float: right;
@@ -83,11 +83,11 @@ export class CandidateService {}
   }
 ```
 
-**CSS for button cancel** .not-ok-btn
+**CSS for buttons cancel** .not-ok-btn
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_cancel_hover.png)
 
-**CSS code for button save** .not-ok-btn
+**CSS code for buttons cancel** .not-ok-btn
 ```Bash
   .not-ok-btn {
     float: right;

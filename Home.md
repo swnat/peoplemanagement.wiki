@@ -111,7 +111,7 @@ export class CandidateService {}
   }
 ```
 
-**CSS buttons ADD participants** .btn-add-part \
+**CSS buttons ADD participants** .btn btn-primary \
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_add.png)
 ![](https://github.com/swnat/peoplemanagement/blob/assets/button_add_hover.png)
 
@@ -181,7 +181,7 @@ In the case of DOM the following structure will be followed:
      </div>
      ...
      <div class="form-group">
-       <button type="submit" class="ok-btn">Save</button>
+       <button type="submit" class="ok-btn">SAVE</button>
      </div>
    </form>
  </div>
